@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="pl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mówki - logopeda Janina Kowalska w Łodzi. Diagnoza, terapia logopedyczna, pomoce i zabawy rozwojowe dla dzieci." />
+  <title>Akademia Mówki | Logopeda Łódź</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Nunito', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+            display: ['Quicksand', 'Nunito', 'ui-sans-serif', 'system-ui', 'sans-serif']
+          },
+          colors: {
+            mint: '#BFEBDD',
+            skysoft: '#BFE3F8',
+            blush: '#F8C8D8',
+            lemon: '#FFF1A8',
+            ink: '#263238',
+            cream: '#FFFDF8'
+          },
+          boxShadow: {
+            soft: '0 18px 55px rgba(38, 50, 56, 0.10)'
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Quicksand:wght@600;700&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <style>
+    body {
+      background:
+        radial-gradient(circle at top left, rgba(191, 235, 221, 0.72), transparent 32rem),
+        radial-gradient(circle at 88% 10%, rgba(248, 200, 216, 0.50), transparent 28rem),
+        linear-gradient(180deg, #fffdf8 0%, #f9feff 55%, #fffdf8 100%);
+    }
+    .section-pad { padding-block: clamp(4rem, 8vw, 7rem); }
+    .soft-grid {
+      background-image:
+        linear-gradient(rgba(38, 50, 56, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(38, 50, 56, 0.05) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+    .product-art {
+      background-image: var(--art);
+      background-position: center;
+      background-size: cover;
+    }
+  </style>
+</head>
+<body class="font-sans text-ink antialiased">
+  <header class="sticky top-0 z-50 border-b border-white/70 bg-cream/90 backdrop-blur">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6 lg:px-8" aria-label="Nawigacja główna">
+      <a href="#start" class="flex min-w-0 items-center gap-3">
+        <span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-mint text-lg font-extrabold text-ink shadow-sm" aria-label="Logo Akademia Mówki">AM</span>
+        <span class="truncate font-display text-xl font-bold tracking-normal">Akademia Mówki</span>
+      </a>
+      <div class="hidden items-center gap-5 text-sm font-bold text-ink/75 lg:flex">
+        <a class="transition hover:text-ink" href="#o-mnie">O mnie</a>
+        <a class="transition hover:text-ink" href="#cennik">Cennik</a>
+        <a class="transition hover:text-ink" href="#kalendarz">Kalendarz</a>
+        <a class="transition hover:text-ink" href="#pomoce">Pomoce</a>
+        <a class="transition hover:text-ink" href="#opinie">Opinie</a>
+        <a class="transition hover:text-ink" href="#kontakt">Kontakt</a>
+        <a class="inline-flex items-center gap-1 transition hover:text-ink" href="https://www.instagram.com/" target="_blank" rel="noreferrer">
+          <i data-lucide="instagram" class="h-4 w-4"></i>
+          Instagram
+        </a>
+      </div>
+      <a href="#kalendarz" class="inline-flex shrink-0 items-center gap-2 rounded-full bg-ink px-4 py-3 text-sm font-extrabold text-white shadow-sm transition hover:-translate-y-0.5 hover:bg-ink/90 focus:outline-none focus:ring-4 focus:ring-skysoft sm:px-5">
+        <i data-lucide="calendar-plus" class="h-4 w-4"></i>
+        <span class="hidden sm:inline">Umów wizytę</span>
+        <span class="sm:hidden">Wizyta</span>
+      </a>
+    </nav>
+  </header>
+
+  <main id="start">
+    <section class="relative overflow-hidden">
+      <div class="mx-auto grid max-w-7xl items-center gap-10 px-4 py-14 sm:px-6 sm:py-20 lg:grid-cols-[1.05fr_0.95fr] lg:px-8 lg:py-24">
+        <div class="min-w-0">
+          <p class="mb-4 inline-flex rounded-full bg-white/85 px-4 py-2 text-sm font-extrabold text-ink shadow-sm ring-1 ring-ink/5">
+            Logopeda dziecięcy w Łodzi, ul. Przemysłowa
+          </p>
+          <h1 class="font-display text-4xl font-bold leading-tight tracking-normal text-ink sm:text-5xl lg:text-6xl">
+            Akademia Mówki
+          </h1>
+          <p class="mt-5 max-w-2xl text-lg leading-8 text-ink/75 sm:text-xl">
+            Wspieramy rozwój Twojego dziecka w Łodzi poprzez spokojną diagnozę, przyjazną terapię i ćwiczenia dopasowane do wieku oraz potrzeb małego pacjenta.
+          </p>
+          <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+            <a href="#kalendarz" class="inline-flex items-center justify-center gap-2 rounded-full bg-blush px-7 py-4 text-base font-extrabold text-ink shadow-sm transition hover:-translate-y-0.5 focus:outline-none focus:ring-4 focus:ring-blush/40">
+              <i data-lucide="calendar-check" class="h-5 w-5"></i>
+              Umów wizytę
+            </a>
+            <a href="#pomoce" class="inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-4 text-base font-extrabold text-ink shadow-sm ring-1 ring-ink/10 transition hover:-translate-y-0.5 focus:outline-none focus:ring-4 focus:ring-skysoft">
+              <i data-lucide="sparkles" class="h-5 w-5"></i>
+              Gry i zabawy
+            </a>
+          </div>
+        </div>
+
+        <div class="relative">
+          <div class="aspect-[4/3] rounded-[2rem] bg-white p-4 shadow-soft ring-1 ring-ink/5">
+            <div class="soft-grid grid h-full place-items-center rounded-[1.5rem] bg-gradient-to-br from-mint via-skysoft to-blush p-5 text-center sm:p-8">
+              <div class="w-full max-w-sm rounded-3xl bg-white/75 p-6 shadow-sm backdrop-blur sm:p-8">
+                <div class="mx-auto mb-5 h-36 w-36 overflow-hidden rounded-full bg-white shadow-sm ring-4 ring-white">
+                  <svg viewBox="0 0 220 220" class="h-full w-full" role="img" aria-label="Ilustracja logopedki">
+                    <rect width="220" height="220" fill="#FFFDF8"></rect>
+                    <circle cx="110" cy="110" r="102" fill="#BFE3F8"></circle>
+                    <circle cx="80" cy="74" r="42" fill="#4B3A34"></circle>
+                    <circle cx="122" cy="75" r="48" fill="#4B3A34"></circle>
+                    <circle cx="110" cy="94" r="48" fill="#F6C9B8"></circle>
+                    <path d="M64 96c8-48 80-60 96 0-10-18-29-27-54-27-20 0-34 8-42 27z" fill="#4B3A34"></path>
+                    <circle cx="92" cy="100" r="5" fill="#263238"></circle>
+                    <circle cx="128" cy="100" r="5" fill="#263238"></circle>
+                    <path d="M95 124c10 12 24 12 34 0" fill="none" stroke="#263238" stroke-width="5" stroke-linecap="round"></path>
+                    <path d="M54 202c8-42 32-66 56-66s48 24 56 66" fill="#BFEBDD"></path>
+                    <path d="M90 142l20 28 20-28" fill="#fff"></path>
+                    <circle cx="166" cy="86" r="19" fill="#F8C8D8"></circle>
+                    <path d="M159 85h14M166 78v14" stroke="#263238" stroke-width="4" stroke-linecap="round"></path>
+                  </svg>
+                </div>
+                <p class="font-display text-2xl font-bold">Janina Kowalska</p>
+                <p class="mt-3 text-ink/70">Logopedka dziecięca, ciepłe podejście i konkretna terapia.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="o-mnie" class="section-pad bg-white/72">
+      <div class="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-[0.8fr_1.2fr] lg:px-8">
+        <div>
+          <p class="text-sm font-extrabold uppercase tracking-[0.18em] text-ink/50">O mnie</p>
+          <h2 class="mt-3 font-display text-3xl font-bold sm:text-4xl">Janina Kowalska</h2>
+          <p class="mt-3 text-lg font-bold text-ink/70">Logopeda, specjalistka Mówki</p>
+        </div>
+        <div class="rounded-3xl bg-cream p-6 shadow-sm ring-1 ring-ink/5 sm:p-8">
+          <p class="text-lg leading-8 text-ink/75">
+            Jestem 24-letnią absolwentką studiów magisterskich na kierunku Logopedia z audiologią, a obecnie rozwijam swoje kompetencje w zakresie neurologopedii. W pracy stawiam na spokojną atmosferę, jasną komunikację z rodzicami i ćwiczenia, które dzieci mogą oswoić przez zabawę.
+          </p>
+          <p class="mt-5 text-lg leading-8 text-ink/75">
+            Łączę świeżą wiedzę akademicką z pasją do nowoczesnych metod terapii. Pomagam dzieciom w diagnozie i usprawnianiu mowy, wspieram rozwój czytania oraz dobieram proste aktywności do codziennej pracy w domu.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="cennik" class="section-pad">
+      <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+        <div class="mb-8 text-center">
+          <p class="text-sm font-extrabold uppercase tracking-[0.18em] text-ink/50">Cennik</p>
+          <h2 class="mt-3 font-display text-3xl font-bold sm:text-4xl">Usługi i ceny</h2>
+        </div>
+        <div class="overflow-hidden rounded-3xl bg-white shadow-soft ring-1 ring-ink/5">
+          <table class="w-full border-collapse text-left">
+            <thead class="bg-mint/70">
+              <tr>
+                <th class="px-5 py-4 text-sm font-extrabold uppercase tracking-wide">Usługa</th>
+                <th class="px-5 py-4 text-right text-sm font-extrabold uppercase tracking-wide">Cena</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-ink/10">
+              <tr>
+                <td class="px-5 py-5 font-bold">Diagnoza logopedyczna</td>
+                <td class="px-5 py-5 text-right font-extrabold">150 zł</td>
+              </tr>
+              <tr>
+                <td class="px-5 py-5 font-bold">Lekcja logopedii</td>
+                <td class="px-5 py-5 text-right font-extrabold">100 zł</td>
+              </tr>
+              <tr>
+                <td class="px-5 py-5 font-bold">Pomoc w rozwoju czytania / zajęcia rozwojowe</td>
+                <td class="px-5 py-5 text-right font-extrabold">80 zł</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="kalendarz" class="section-pad bg-white/72">
+      <div class="mx-auto grid max-w-7xl gap-8 px-4 sm:px-6 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] lg:px-8">
+        <div class="min-w-0">
+          <p class="text-sm font-extrabold uppercase tracking-[0.18em] text-ink/50">Kalendarz</p>
+          <h2 class="mt-3 font-display text-3xl font-bold sm:text-4xl">Wybierz termin wizyty</h2>
+          <p class="mt-4 text-lg leading-8 text-ink/70">
+            Wybierz dzień i godzinę podobnie jak w systemach rezerwacji medycznej. Kliknięcie terminu uzupełnia formularz i przygotowuje wydarzenie Google Calendar.
+          </p>
+
+          <div class="mt-8 overflow-hidden rounded-[2rem] bg-white shadow-soft ring-1 ring-ink/5">
+            <div class="flex items-center justify-between gap-3 border-b border-ink/10 p-4">
+              <button class="grid h-11 w-11 place-items-center rounded-full bg-cream text-ink/50" type="button" aria-label="Poprzednie dni">
+                <i data-lucide="chevron-left" class="h-5 w-5"></i>
+              </button>
+              <p class="font-display text-xl font-bold">Najbliższe terminy</p>
+              <button class="grid h-11 w-11 place-items-center rounded-full bg-mint" type="button" aria-label="Następne dni">
+                <i data-lucide="chevron-right" class="h-5 w-5"></i>
+              </button>
+            </div>
+            <div class="max-w-full overflow-x-auto">
+              <div class="grid w-[720px] max-w-none grid-cols-5 gap-0 p-4 text-center" id="slotList" aria-label="Dostępne terminy">
+                <div class="px-2">
+                  <p class="font-bold">Dziś</p>
+                  <p class="text-sm text-ink/60">5 Cze</p>
+                  <div class="mt-6 space-y-4 text-ink/45">
+                    <p>-</p><p>-</p><p>-</p><p>-</p>
+                  </div>
+                </div>
+                <div class="px-2">
+                  <p class="font-bold">Jutro</p>
+                  <p class="text-sm text-ink/60">6 Cze</p>
+                  <div class="mt-6 space-y-4 text-ink/45">
+                    <p>-</p><p>-</p><p>-</p><p>-</p>
+                  </div>
+                </div>
+                <div class="px-2">
+                  <p class="font-bold">Ndz.</p>
+                  <p class="text-sm text-ink/60">7 Cze</p>
+                  <div class="mt-6 space-y-4 text-ink/45">
+                    <p>-</p><p>-</p><p>-</p><p>-</p>
+                  </div>
+                </div>
+                <div class="px-2">
+                  <p class="font-bold">Pon.</p>
+                  <p class="text-sm text-ink/60">8 Cze</p>
+                  <div class="mt-5 space-y-3">
+                    <button class="slot w-full rounded-full bg-mint/70 px-4 py-3 font-extrabold text-teal-900 transition hover:-translate-y-0.5 hover:bg-mint" data-start="20260608T093000" data-end="20260608T103000" data-label="Poniedziałek, 8 czerwca, 09:30" type="button">09:30</button>
+                    <button class="slot w-full rounded-full bg-mint/70 px-4 py-3 font-extrabold text-teal-900 transition hover:-translate-y-0.5 hover:bg-mint" data-start="20260608T100000" data-end="20260608T110000" data-label="Poniedziałek, 8 czerwca, 10:00" type="button">10:00</button>
+                    <button class="slot w-full rounded-full bg-mint/70 px-4 py-3 font-extrabold text-teal-900 transition hover:-translate-y-0.5 hover:bg-mint" data-start="20260608T103000" data-end="20260608T113000" data-label="Poniedziałek, 8 czerwca, 10:30" type="button">10:30</button>
+                    <p class="py-3 text-ink/45">-</p>
+                  </div>
+                </div>
+                <div class="px-2">
+                  <p class="font-bold">Wt.</p>
+                  <p class="text-sm text-ink/60">9 Cze</p>
+                  <div class="mt-5 space-y-3">
+                    <button class="slot w-full rounded-full bg-skysoft/80 px-4 py-3 font-extrabold text-sky-950 transition hover:-translate-y-0.5 hover:bg-skysoft" data-start="20260609T140000" data-end="20260609T150000" data-label="Wtorek, 9 czerwca, 14:00" type="button">14:00</button>
+                    <button class="slot w-full rounded-full bg-skysoft/80 px-4 py-3 font-extrabold text-sky-950 transition hover:-translate-y-0.5 hover:bg-skysoft" data-start="20260609T153000" data-end="20260609T163000" data-label="Wtorek, 9 czerwca, 15:30" type="button">15:30</button>
+                    <p class="py-3 text-ink/45">-</p>
+                    <p class="py-3 text-ink/45">-</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="rounded-3xl bg-white p-6 shadow-soft ring-1 ring-ink/5 sm:p-8">
+          <h3 class="font-display text-2xl font-bold">Rezerwacja</h3>
+          <form id="bookingForm" class="mt-6">
+            <label class="block text-sm font-extrabold" for="name">Imię</label>
+            <input class="mt-2 w-full rounded-2xl border border-ink/10 bg-cream px-4 py-3 outline-none transition focus:border-ink focus:ring-4 focus:ring-skysoft" id="name" name="name" type="text" autocomplete="given-name" required />
+
+            <label class="mt-5 block text-sm font-extrabold" for="phone">Telefon</label>
+            <input class="mt-2 w-full rounded-2xl border border-ink/10 bg-cream px-4 py-3 outline-none transition focus:border-ink focus:ring-4 focus:ring-skysoft" id="phone" name="phone" type="tel" autocomplete="tel" required />
+
+            <label class="mt-5 block text-sm font-extrabold" for="service">Wybrana usługa</label>
+            <select class="mt-2 w-full rounded-2xl border border-ink/10 bg-cream px-4 py-3 outline-none transition focus:border-ink focus:ring-4 focus:ring-skysoft" id="service" name="service" required>
+              <option value="">Wybierz usługę</option>
+              <option>Diagnoza logopedyczna</option>
+              <option>Lekcja logopedii</option>
+              <option>Pomoc w rozwoju czytania / zajęcia rozwojowe</option>
+            </select>
+
+            <label class="mt-5 block text-sm font-extrabold" for="selectedSlot">Termin</label>
+            <input class="mt-2 w-full rounded-2xl border border-ink/10 bg-cream px-4 py-3 outline-none transition focus:border-ink focus:ring-4 focus:ring-skysoft" id="selectedSlot" name="selectedSlot" type="text" placeholder="Wybierz termin z listy obok" readonly required />
+            <input id="slotStart" name="slotStart" type="hidden" />
+            <input id="slotEnd" name="slotEnd" type="hidden" />
+
+            <button class="mt-7 inline-flex w-full items-center justify-center gap-2 rounded-full bg-blush px-6 py-4 font-extrabold text-ink shadow-sm transition hover:-translate-y-0.5 focus:outline-none focus:ring-4 focus:ring-blush/40" type="submit">
+              <i data-lucide="send" class="h-5 w-5"></i>
+              Zapisz się
+            </button>
+          </form>
+
+          <div class="mt-7 rounded-3xl bg-cream p-5 ring-1 ring-ink/5">
+            <p class="font-extrabold">Miejsce na prawdziwą synchronizację z Google Calendar</p>
+            <p class="mt-2 text-sm leading-6 text-ink/65">Żeby automatycznie pobierać wolne terminy i blokować zajęte godziny na koncie Google, potrzebny jest Google Appointment Schedule, Calendly albo backend z Google Calendar API i OAuth. Ten plik HTML ma gotowy front pod taką integrację.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pomoce" class="section-pad">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="mb-8 max-w-3xl">
+          <p class="text-sm font-extrabold uppercase tracking-[0.18em] text-ink/50">Pomoce i zabawy</p>
+          <h2 class="mt-3 font-display text-3xl font-bold sm:text-4xl">Przykładowe gry dla dzieci</h2>
+          <p class="mt-4 text-lg leading-8 text-ink/70">Gotowe inspiracje do wykorzystania w domu lub gabinecie.</p>
+        </div>
+
+        <div class="grid gap-5 lg:grid-cols-3">
+          <article class="rounded-3xl bg-white p-6 shadow-sm ring-1 ring-ink/5">
+            <div class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-full bg-mint">
+              <i data-lucide="wind" class="h-6 w-6"></i>
+            </div>
+            <h3 class="font-display text-2xl font-bold">Rakieta oddechowa</h3>
+            <p class="mt-3 leading-7 text-ink/70">Dziecko dmucha przez słomkę na papierową rakietę i przesuwa ją po torze. Celem jest długi, spokojny wydech.</p>
+            <div class="mt-5 rounded-2xl bg-mint/45 p-4">
+              <p class="font-bold">Materiały: słomka, kartka, lekka rakieta z papieru.</p>
+            </div>
+          </article>
+
+          <article class="rounded-3xl bg-white p-6 shadow-sm ring-1 ring-ink/5">
+            <div class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-full bg-skysoft">
+              <i data-lucide="volume-2" class="h-6 w-6"></i>
+            </div>
+            <h3 class="font-display text-2xl font-bold">Echo sylab</h3>
+            <p class="mt-3 leading-7 text-ink/70">Rodzic wypowiada krótkie sylaby, a dziecko powtarza je jak echo: ma, mo, mu, pa, po, pu. Tempo można zmieniać.</p>
+            <div class="mt-5 rounded-2xl bg-skysoft/45 p-4">
+              <p class="font-bold">Cel: rytm, słuch fonemowy i płynne powtarzanie.</p>
+            </div>
+          </article>
+
+          <article class="rounded-3xl bg-white p-6 shadow-sm ring-1 ring-ink/5">
+            <div class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-full bg-blush">
+              <i data-lucide="smile" class="h-6 w-6"></i>
+            </div>
+            <h3 class="font-display text-2xl font-bold">Minki w lustrze</h3>
+            <p class="mt-3 leading-7 text-ink/70">Dziecko losuje minkę i próbuje ją odtworzyć przed lustrem: szeroki uśmiech, ryjek, kląskanie, język do nosa.</p>
+            <div class="mt-5 rounded-2xl bg-blush/45 p-4">
+              <p class="font-bold">Cel: sprawność warg, języka i policzków.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="mt-8 rounded-3xl bg-white p-6 shadow-soft ring-1 ring-ink/5 sm:p-8">
+          <div class="grid gap-6 lg:grid-cols-[0.9fr_1.1fr]">
+            <div>
+              <h3 class="font-display text-2xl font-bold">Mini-generator ćwiczenia</h3>
+              <p class="mt-3 leading-7 text-ink/70">Kliknij przycisk i wylosuj krótką zabawę na dziś.</p>
+              <button id="activityButton" class="mt-5 inline-flex items-center gap-2 rounded-full bg-ink px-6 py-4 font-extrabold text-white transition hover:-translate-y-0.5">
+                <i data-lucide="dice-5" class="h-5 w-5"></i>
+                Losuj zabawę
+              </button>
+            </div>
+            <div class="rounded-3xl bg-cream p-6">
+              <p class="text-sm font-extrabold uppercase tracking-[0.18em] text-ink/50">Dziś spróbuj</p>
+              <p id="activityResult" class="mt-3 text-xl font-bold leading-8">Powiedz 5 razy „pa-po-pu”, a po każdej serii zrób szeroki uśmiech.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sklep" class="section-pad bg-white/72">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="mb-8 max-w-3xl">
+          <p class="text-sm font-extrabold uppercase tracking-[0.18em] text-ink/50">Sklep z pomocami</p>
+          <h2 class="mt-3 font-display text-3xl font-bold sm:text-4xl">Materiały do ćwiczeń w domu</h2>
+          <p class="mt-4 text-lg leading-8 text-ink/70">Produkty cyfrowe. Linki w przyciskach można podmienić na LemonSqueezy lub Gumroad.</p>
+        </div>
+        <div class="grid gap-5 md:grid-cols-3">
+          <article class="rounded-3xl bg-cream p-6 shadow-sm ring-1 ring-ink/5">
+            <div class="mb-5 overflow-hidden rounded-2xl bg-mint/60">
+              <svg viewBox="0 0 420 252" class="h-full w-full" role="img" aria-label="Ilustracja kart do różnicowania głosek">
+                <rect width="420" height="252" fill="#DDF7EF"></rect>
+                <circle cx="354" cy="44" r="58" fill="#F8C8D8" opacity=".75"></circle>
+                <circle cx="70" cy="204" r="62" fill="#BFE3F8" opacity=".85"></circle>
+                <rect x="82" y="54" width="112" height="144" rx="18" fill="#fff" stroke="#263238" stroke-width="4" transform="rotate(-8 138 126)"></rect>
+                <rect x="154" y="42" width="112" height="144" rx="18" fill="#fff" stroke="#263238" stroke-width="4" transform="rotate(4 210 114)"></rect>
+                <rect x="232" y="62" width="112" height="144" rx="18" fill="#fff" stroke="#263238" stroke-width="4" transform="rotate(10 288 134)"></rect>
+                <path d="M111 129c16-22 38-22 54 0" fill="none" stroke="#263238" stroke-width="8" stroke-linecap="round"></path>
+                <circle cx="133" cy="99" r="8" fill="#263238"></circle>
+                <circle cx="164" cy="94" r="8" fill="#263238"></circle>
+                <path d="M191 108h42M191 133h58" stroke="#BFEBDD" stroke-width="12" stroke-linecap="round"></path>
+                <path d="M266 117c13-18 33-18 46 0" fill="none" stroke="#263238" stroke-width="8" stroke-linecap="round"></path>
+                <path d="M268 147h42" stroke="#F8C8D8" stroke-width="12" stroke-linecap="round"></path>
+              </svg>
+            </div>
+            <h3 class="font-display text-2xl font-bold">Zestaw Różnicowanie Głoskowe</h3>
+            <p class="mt-3 leading-7 text-ink/70">Karty minimalnych par dla treningu słuchu i precyzyjnego rozpoznawania podobnych głosek.</p>
+            <div class="mt-5 flex items-center justify-between gap-4">
+              <span class="text-2xl font-extrabold">29 zł</span>
+              <a href="#" class="rounded-full bg-ink px-5 py-3 text-sm font-extrabold text-white transition hover:bg-ink/90" aria-label="Kup Zestaw Różnicowanie Głoskowe">Kup teraz</a>
+            </div>
+          </article>
+          <article class="rounded-3xl bg-cream p-6 shadow-sm ring-1 ring-ink/5">
+            <div class="mb-5 overflow-hidden rounded-2xl bg-skysoft/70">
+              <svg viewBox="0 0 420 252" class="h-full w-full" role="img" aria-label="Ilustracja kosmicznego toru oddechowego">
+                <rect width="420" height="252" fill="#DDF2FF"></rect>
+                <circle cx="320" cy="64" r="34" fill="#FFF1A8"></circle>
+                <circle cx="83" cy="70" r="4" fill="#fff"></circle>
+                <circle cx="146" cy="40" r="5" fill="#fff"></circle>
+                <circle cx="366" cy="128" r="5" fill="#fff"></circle>
+                <path d="M62 174C122 84 210 230 300 111c28-37 54-48 78-41" fill="none" stroke="#fff" stroke-width="18" stroke-linecap="round"></path>
+                <path d="M62 174C122 84 210 230 300 111c28-37 54-48 78-41" fill="none" stroke="#263238" stroke-width="4" stroke-linecap="round" stroke-dasharray="12 14"></path>
+                <path d="M123 137l66-30-21 70-18-28-27-12z" fill="#F8C8D8" stroke="#263238" stroke-width="4" stroke-linejoin="round"></path>
+                <path d="M171 112l24-16-8 28" fill="#BFEBDD" stroke="#263238" stroke-width="4" stroke-linejoin="round"></path>
+                <circle cx="251" cy="180" r="20" fill="#BFEBDD" stroke="#263238" stroke-width="4"></circle>
+                <path d="M244 180h14" stroke="#263238" stroke-width="4" stroke-linecap="round"></path>
+              </svg>
+            </div>
+            <h3 class="font-display text-2xl font-bold">Kosmiczny Tor Oddechowy</h3>
+            <p class="mt-3 leading-7 text-ink/70">Plansza do ćwiczeń oddechowych dla dzieci, wspierająca kontrolę wydechu przez zabawę.</p>
+            <div class="mt-5 flex items-center justify-between gap-4">
+              <span class="text-2xl font-extrabold">19 zł</span>
+              <a href="#" class="rounded-full bg-ink px-5 py-3 text-sm font-extrabold text-white transition hover:bg-ink/90" aria-label="Kup Kosmiczny Tor Oddechowy">Kup teraz</a>
+            </div>
+          </article>
+          <article class="rounded-3xl bg-cream p-6 shadow-sm ring-1 ring-ink/5">
+            <div class="mb-5 overflow-hidden rounded-2xl bg-blush/70">
+              <svg viewBox="0 0 420 252" class="h-full w-full" role="img" aria-label="Ilustracja memory onomatopei">
+                <rect width="420" height="252" fill="#FFE6EF"></rect>
+                <circle cx="70" cy="56" r="44" fill="#BFEBDD" opacity=".9"></circle>
+                <circle cx="344" cy="196" r="54" fill="#BFE3F8" opacity=".8"></circle>
+                <rect x="84" y="52" width="98" height="98" rx="18" fill="#fff" stroke="#263238" stroke-width="4"></rect>
+                <rect x="202" y="52" width="98" height="98" rx="18" fill="#fff" stroke="#263238" stroke-width="4"></rect>
+                <rect x="143" y="120" width="98" height="98" rx="18" fill="#fff" stroke="#263238" stroke-width="4"></rect>
+                <path d="M120 100c9-10 18-10 27 0M116 119c15 12 31 12 46 0" fill="none" stroke="#263238" stroke-width="6" stroke-linecap="round"></path>
+                <path d="M228 102h46M228 124h33" stroke="#BFE3F8" stroke-width="12" stroke-linecap="round"></path>
+                <path d="M175 160c12-15 26-15 38 0" fill="none" stroke="#263238" stroke-width="6" stroke-linecap="round"></path>
+                <path d="M172 181h48" stroke="#F8C8D8" stroke-width="12" stroke-linecap="round"></path>
+                <path d="M318 88c18 8 30 20 37 39M340 75c27 12 45 30 54 58" fill="none" stroke="#263238" stroke-width="5" stroke-linecap="round"></path>
+              </svg>
+            </div>
+            <h3 class="font-display text-2xl font-bold">Memory Onomatopei</h3>
+            <p class="mt-3 leading-7 text-ink/70">Gra rozwijająca aparat mowy przez dźwięki, powtarzanie i lekkie ćwiczenia artykulacyjne.</p>
+            <div class="mt-5 flex items-center justify-between gap-4">
+              <span class="text-2xl font-extrabold">35 zł</span>
+              <a href="#" class="rounded-full bg-ink px-5 py-3 text-sm font-extrabold text-white transition hover:bg-ink/90" aria-label="Kup Memory Onomatopei">Kup teraz</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="opinie" class="section-pad">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="mb-8 max-w-3xl">
+          <p class="text-sm font-extrabold uppercase tracking-[0.18em] text-ink/50">Opinie Google</p>
+          <h2 class="mt-3 font-display text-3xl font-bold sm:text-4xl">Opinie rodziców</h2>
+          <p class="mt-4 text-lg leading-8 text-ink/70">Poniżej jest gotowe miejsce na opinie z Google. Automatyczne pobieranie opinii z konta wymaga Google Business Profile API albo widgetu typu Trustindex/Elfsight.</p>
+        </div>
+        <div class="grid gap-5 md:grid-cols-3">
+          <article class="rounded-3xl bg-white p-6 shadow-sm ring-1 ring-ink/5">
+            <div class="flex gap-1 text-lg font-extrabold text-amber-400">★★★★★</div>
+            <p class="mt-4 leading-7 text-ink/70">Pani Janina ma świetne podejście do dzieci. Syn szybko poczuł się swobodnie i chętnie wraca na zajęcia.</p>
+            <p class="mt-5 font-extrabold">Opinia z Google</p>
+          </article>
+          <article class="rounded-3xl bg-white p-6 shadow-sm ring-1 ring-ink/5">
+            <div class="flex gap-1 text-lg font-extrabold text-amber-400">★★★★★</div>
+            <p class="mt-4 leading-7 text-ink/70">Bardzo konkretnie omówiona diagnoza i jasne ćwiczenia do domu. Duży plus za spokojną atmosferę.</p>
+            <p class="mt-5 font-extrabold">Opinia z Google</p>
+          </article>
+          <article class="rounded-3xl bg-white p-6 shadow-sm ring-1 ring-ink/5">
+            <div class="flex gap-1 text-lg font-extrabold text-amber-400">★★★★★</div>
+            <p class="mt-4 leading-7 text-ink/70">Zajęcia są prowadzone kreatywnie, a dziecko traktuje je jak zabawę. Polecam rodzicom z Łodzi.</p>
+            <p class="mt-5 font-extrabold">Opinia z Google</p>
+          </article>
+        </div>
+        <div class="mt-6 rounded-3xl bg-white p-6 shadow-sm ring-1 ring-ink/5">
+          <div class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+            <div>
+              <p class="font-bold">Widget opinii Google</p>
+              <p class="mt-2 text-sm leading-6 text-ink/65">Po połączeniu profilu firmy wklej tutaj kod widgetu. To najprostsza metoda bez budowania backendu.</p>
+            </div>
+            <a class="inline-flex items-center justify-center gap-2 rounded-full bg-mint px-5 py-3 text-sm font-extrabold text-ink transition hover:-translate-y-0.5" href="https://www.google.com/search?q=M%C3%B3wki%20Przemys%C5%82owa%2010%20%C5%81%C3%B3d%C5%BA%20opinie" target="_blank" rel="noreferrer">
+              <i data-lucide="star" class="h-4 w-4"></i>
+              Zobacz w Google
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontakt" class="section-pad bg-white/72">
+      <div class="mx-auto grid max-w-7xl gap-8 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
+        <div>
+          <p class="text-sm font-extrabold uppercase tracking-[0.18em] text-ink/50">Kontakt</p>
+          <h2 class="mt-3 font-display text-3xl font-bold sm:text-4xl">Akademia Mówki</h2>
+          <p class="mt-4 text-lg leading-8 text-ink/70">Łódź, ul. Przemysłowa 10. Najszybszy kontakt przez formularz rezerwacji, e-mail albo Instagram.</p>
+          <div class="mt-6 grid gap-4 sm:grid-cols-2">
+            <div class="rounded-3xl bg-white p-5 shadow-sm ring-1 ring-ink/5">
+              <i data-lucide="map-pin" class="h-6 w-6"></i>
+              <p class="mt-3 font-extrabold">Adres</p>
+              <p class="mt-1 text-ink/70">ul. Przemysłowa 10, Łódź</p>
+            </div>
+            <div class="rounded-3xl bg-white p-5 shadow-sm ring-1 ring-ink/5">
+              <i data-lucide="mail" class="h-6 w-6"></i>
+              <p class="mt-3 font-extrabold">E-mail</p>
+              <p class="mt-1 break-all text-ink/70">michalkona07@gmail.com</p>
+            </div>
+            <div class="rounded-3xl bg-white p-5 shadow-sm ring-1 ring-ink/5 sm:col-span-2">
+              <i data-lucide="instagram" class="h-6 w-6"></i>
+              <p class="mt-3 font-extrabold">Instagram</p>
+              <a class="mt-1 inline-flex break-all text-ink/70 underline decoration-ink/20 underline-offset-4 hover:text-ink" href="https://www.instagram.com/" target="_blank" rel="noreferrer">@mowki</a>
+            </div>
+          </div>
+        </div>
+
+        <aside class="rounded-3xl bg-white p-6 shadow-soft ring-1 ring-ink/5 sm:p-8">
+          <h3 class="font-display text-2xl font-bold">Mapa</h3>
+          <a class="mt-4 inline-flex rounded-full bg-mint px-5 py-3 text-sm font-extrabold text-ink transition hover:-translate-y-0.5" href="https://www.google.com/maps/search/?api=1&query=Przemys%C5%82owa%2010%2C%20%C5%81%C3%B3d%C5%BA" target="_blank" rel="noreferrer">
+            Otwórz mapę
+          </a>
+          <div class="mt-6 overflow-hidden rounded-3xl bg-cream shadow-sm ring-1 ring-ink/5">
+            <iframe
+              title="Mapa: Przemysłowa 10, Łódź"
+              src="https://maps.google.com/maps?q=Przemys%C5%82owa%2010%2C%20%C5%81%C3%B3d%C5%BA&output=embed"
+              class="h-80 w-full border-0"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-ink/10 bg-white/80">
+    <div class="mx-auto flex max-w-7xl flex-col gap-3 px-4 py-8 text-sm text-ink/60 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
+      <p>&copy; 2026 Akademia Mówki. Wszystkie prawa zastrzeżone.</p>
+      <p>Logopeda Janina Kowalska, Łódź</p>
+    </div>
+  </footer>
+
+  <script>
+    const ownerEmail = 'michalkona07@gmail.com';
+    const contactEmail = 'michalkona07@gmail.com';
+    const form = document.getElementById('bookingForm');
+    const slotList = document.getElementById('slotList');
+    const selectedSlot = document.getElementById('selectedSlot');
+    const slotStart = document.getElementById('slotStart');
+    const slotEnd = document.getElementById('slotEnd');
+    const calendarHeader = document.querySelector('#kalendarz .border-b');
+    const calendarNavButtons = document.querySelectorAll('#kalendarz button[aria-label]');
+    const prevWeekButton = calendarNavButtons[0];
+    const nextWeekButton = calendarNavButtons[1];
+    const weekLabel = document.createElement('p');
+    weekLabel.className = 'mt-1 text-sm font-bold text-ink/55';
+    const activities = [
+      'Powiedz 5 razy "pa-po-pu", a po każdej serii zrób szeroki uśmiech.',
+      'Dmuchaj przez słomkę na małą kulkę z waty i spróbuj przesunąć ją do mety.',
+      'Zagrajcie w echo: rodzic mówi "ma-me-mi", dziecko powtarza w tym samym rytmie.',
+      'Przed lustrem zrób 6 minek: uśmiech, ryjek, balonik, kląskanie, język w prawo i w lewo.',
+      'Wymyślcie 5 słów zaczynających się na "s", a potem powiedzcie je bardzo powoli.'
+    ];
+    const dayNames = ['Ndz.', 'Pon.', 'Wt.', 'Śr.', 'Czw.', 'Pt.', 'Sob.'];
+    const monthNames = ['stycznia', 'lutego', 'marca', 'kwietnia', 'maja', 'czerwca', 'lipca', 'sierpnia', 'września', 'października', 'listopada', 'grudnia'];
+    const slotTimes = [];
+    let activeWeekOffset = 0;
+    let activeSlotButton = null;
+
+    for (let hour = 8; hour <= 20; hour += 1) {
+      slotTimes.push(`${String(hour).padStart(2, '0')}:00`);
+      if (hour < 20) {
+        slotTimes.push(`${String(hour).padStart(2, '0')}:30`);
+      }
+    }
+
+    function startOfWeek(date) {
+      const nextMonday = new Date(date);
+      const day = nextMonday.getDay();
+      const daysUntilMonday = day === 0 ? 1 : 8 - day;
+      nextMonday.setDate(nextMonday.getDate() + daysUntilMonday + activeWeekOffset * 7);
+      nextMonday.setHours(0, 0, 0, 0);
+      return nextMonday;
+    }
+
+    function toCalendarStamp(date) {
+      const year = date.getFullYear();
+      const month = String(date.getMonth() + 1).padStart(2, '0');
+      const day = String(date.getDate()).padStart(2, '0');
+      const hour = String(date.getHours()).padStart(2, '0');
+      const minute = String(date.getMinutes()).padStart(2, '0');
+      return `${year}${month}${day}T${hour}${minute}00`;
+    }
+
+    function slotLabel(date, time) {
+      return `${dayNames[date.getDay()].replace('.', '')}, ${date.getDate()} ${monthNames[date.getMonth()]}, ${time}`;
+    }
+
+    function selectSlot(button) {
+      if (activeSlotButton) {
+        activeSlotButton.classList.remove('ring-4', 'ring-ink', 'bg-blush');
+      }
+      activeSlotButton = button;
+      button.classList.add('ring-4', 'ring-ink', 'bg-blush');
+      selectedSlot.value = button.dataset.label;
+      slotStart.value = button.dataset.start;
+      slotEnd.value = button.dataset.end;
+      selectedSlot.dispatchEvent(new Event('change'));
+    }
+
+    function renderWeek() {
+      const monday = startOfWeek(new Date());
+      const days = Array.from({ length: 7 }, (_, index) => {
+        const date = new Date(monday);
+        date.setDate(monday.getDate() + index);
+        return date;
+      });
+
+      if (!weekLabel.parentElement) {
+        calendarHeader.querySelector('.font-display')?.parentElement?.appendChild(weekLabel);
+      }
+
+      weekLabel.textContent = `${days[0].getDate()} ${monthNames[days[0].getMonth()]} - ${days[6].getDate()} ${monthNames[days[6].getMonth()]}`;
+      slotList.className = 'grid w-[1180px] max-w-none grid-cols-7 gap-0 p-4 text-center';
+      slotList.innerHTML = '';
+      activeSlotButton = null;
+      selectedSlot.value = '';
+      slotStart.value = '';
+      slotEnd.value = '';
+
+      days.forEach((date) => {
+        const column = document.createElement('div');
+        column.className = 'px-2';
+        column.innerHTML = `
+          <p class="font-bold">${dayNames[date.getDay()]}</p>
+          <p class="text-sm text-ink/60">${date.getDate()} ${monthNames[date.getMonth()].slice(0, 3)}</p>
+          <div class="mt-5 space-y-3 overflow-y-auto" style="max-height:230px;scrollbar-width:thin;scrollbar-color:rgba(38,50,56,0.2) transparent;"></div>
+        `;
+        const slotsWrapper = column.querySelector('div');
+
+        slotTimes.forEach((time) => {
+          const [hour, minute] = time.split(':').map(Number);
+          const start = new Date(date);
+          start.setHours(hour, minute, 0, 0);
+          const end = new Date(start);
+          end.setHours(end.getHours() + 1);
+
+          const button = document.createElement('button');
+          button.type = 'button';
+          button.className = 'slot w-full rounded-full bg-mint/70 px-4 py-3 text-sm font-extrabold text-teal-900 transition hover:-translate-y-0.5 hover:bg-mint';
+          button.textContent = time;
+          button.dataset.start = toCalendarStamp(start);
+          button.dataset.end = toCalendarStamp(end);
+          button.dataset.label = slotLabel(date, time);
+          button.addEventListener('click', () => selectSlot(button));
+          slotsWrapper.appendChild(button);
+        });
+
+        slotList.appendChild(column);
+      });
+    }
+
+    function buildGoogleCalendarUrl({ name, phone, service, label, start, end }) {
+      const details = encodeURIComponent(`Pacjent: ${name}\nTelefon: ${phone}\nUsługa: ${service}\nKalendarz właściciela: ${ownerEmail}`);
+      const title = encodeURIComponent(`Wizyta logopedyczna - ${name}`);
+      const location = encodeURIComponent('Mówki, ul. Przemysłowa 10, Łódź');
+      return `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${title}&dates=${start}/${end}&ctz=Europe%2FWarsaw&details=${details}&location=${location}&add=${ownerEmail}`;
+    }
+
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const data = new FormData(form);
+      const name = data.get('name');
+      const phone = data.get('phone');
+      const service = data.get('service');
+      const label = data.get('selectedSlot');
+      const start = data.get('slotStart');
+      const end = data.get('slotEnd');
+
+      if (!start || !end) {
+        selectedSlot.focus();
+        return;
+      }
+
+      const calendarUrl = buildGoogleCalendarUrl({ name, phone, service, label, start, end });
+      const subject = encodeURIComponent('Zapis na wizytę - Mówki');
+      const body = encodeURIComponent(`Dzień dobry,\n\nchcę umówić wizytę w Mówki.\n\nImię: ${name}\nTelefon: ${phone}\nWybrana usługa: ${service}\nTermin: ${label}\n\nLink Google Calendar:\n${calendarUrl}\n\nProszę o potwierdzenie.\n`);
+      window.open(calendarUrl, '_blank', 'noopener,noreferrer');
+      window.location.href = `mailto:${contactEmail}?subject=${subject}&body=${body}`;
+    });
+
+    document.getElementById('activityButton').addEventListener('click', () => {
+      const result = activities[Math.floor(Math.random() * activities.length)];
+      document.getElementById('activityResult').textContent = result;
+    });
+
+    prevWeekButton.addEventListener('click', () => {
+      activeWeekOffset = Math.max(0, activeWeekOffset - 1);
+      renderWeek();
+    });
+
+    nextWeekButton.addEventListener('click', () => {
+      activeWeekOffset += 1;
+      renderWeek();
+    });
+
+    renderWeek();
+    lucide.createIcons();
+  </script>
+</body>
+</html>
